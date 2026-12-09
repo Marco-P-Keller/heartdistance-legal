@@ -14,7 +14,7 @@
 <body>
 
 <h1>HeartDistance – Datenschutzerklärung</h1>
-<p class="muted">Stand: 7. Dezember 2026 · <a href="#en">English version below</a></p>
+<p class="muted">Stand: 9. Dezember 2026 · <a href="#en">English version below</a></p>
 
 <h2>Verantwortlicher</h2>
 <p>Connexa GmbH, Wilerstrasse 82, 8370 Sirnach, Schweiz<br>
@@ -36,6 +36,7 @@ E-Mail: <a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a> (Datensch
 <p>Diese Daten liegen in der öffentlichen CloudKit-Datenbank der App bei Apple (iCloud). „Öffentlich“ heißt hier: Die Datenbank gehört zur App, nicht zu deinem persönlichen iCloud-Konto, und jede Installation von HeartDistance kann darin lesen. Euer Datensatz ist nicht durchsuchbar oder aufgelistet, sondern wird nur über euren 6-stelligen Pairing-Code gefunden. Wer euren Code kennt, könnte euren Datensatz deshalb mit technischem Aufwand lesen. Teilt den Code und den Einladungslink nur mit eurem Partner.</p>
 <p>Apple betreibt die Datenbank als Auftragsverarbeiter. Der Verantwortliche kann technisch auf die Datenbank zugreifen, tut das aber nur zur Fehlerbehebung. Die Daten werden nur für die Funktionen der App verwendet und nicht ausgewertet, verkauft oder weitergegeben.</p>
 <p><strong>Sofortige Widget-Aktualisierung (ab iOS 26):</strong> Damit ein neues Foto sofort im Widget deines Partners erscheint, speichert die App eine Push-Adresse des Widgets (von Apple vergeben) zusammen mit eurem Pairing-Code auf einem kleinen Server bei Google Firebase (Google LLC, Rechenzentrum USA, us-central1). Der Server schickt nur das Signal „neues Foto“ über Apples Push-Dienst — Fotos, Texte oder Standorte gehen nie über diesen Server.</p>
+<p><strong>Android-App:</strong> HeartDistance gibt es auch für Android, und ein iPhone und ein Android-Telefon können miteinander verbunden sein. Die Android-App greift nicht selbst auf iCloud zu, sondern über unseren Server bei Google Firebase (Google LLC, Rechenzentrum USA, us-central1). Er liest und schreibt für das Android-Gerät dieselben Einträge in der CloudKit-Datenbank (Name, Emoji, auf etwa 100&nbsp;m gerundeter Standort, Fotos, Notizen, Pulse, Antworten auf die Frage des Tages) und reicht sie dabei nur durch, ohne sie zu speichern. Auf dem Server gespeichert werden nur: euer Pairing-Code, die Seite im Faden, eine zufällige Installations- und Geräte-ID und die Push-Adresse des Android-Geräts (Firebase Cloud Messaging). Ist dein Partner auf Android, gelangen auch deine Einträge auf diesem Weg zu seinem Gerät. Die Android-App nutzt keine Analyse-Dienste und bietet derzeit keine Käufe an.</p>
 <p><strong>Übermittlung in die USA:</strong> Google LLC und Apple Inc. sind unter dem EU-US Data Privacy Framework und dem Swiss-U.S. Data Privacy Framework zertifiziert; zusätzlich gelten die Standardvertragsklauseln der EU-Kommission in den Datenschutzbedingungen von Google Cloud und Apple.</p>
 
 <h2>Was nicht passiert</h2>
@@ -66,6 +67,7 @@ E-Mail: <a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a> (Datensch
 <ul>
   <li>Standort, letzte Notiz und letztes Foto werden bei jeder neuen Übermittlung überschrieben.</li>
   <li>Push-Nachrichten zwischen euch (Pulse, Hinweise) werden gelöscht, sobald das Gerät deines Partners sie abgeholt hat.</li>
+  <li>Die Server-Einträge eines Android-Geräts (Pairing-Code, Seite, Geräte-ID, Push-Adresse) werden beim Lösen des Fadens gelöscht; ungültige Push-Adressen entfernt der Server automatisch. Gespeichert bleiben nur die zufällige Installations-ID mit einem Prüfwert (damit sich die App weiter anmelden kann) und, zum Schutz vor dem Durchprobieren von Codes, ein Zähler je Stunde unter einem Hash-Wert der IP-Adresse – die IP-Adresse selbst wird nicht gespeichert.</li>
   <li><strong>„Den Faden lösen“</strong> in den Einstellungen beendet ab Version 4.2.2 den Faden für euch beide: Der gemeinsame Datensatz (Namen, Emojis, Standorte, Fotos, Notizen, Pulse, Meilensteine) wird mit allen zugehörigen Einträgen gelöscht – Antworten auf die Frage des Tages, Reise-Status, Geräteeinträge, Überraschungen und Briefe – ebenso deine Widget-Push-Adresse. Der alte Code kann danach von niemandem mehr verwendet werden; wer ihn eingibt, sieht keine Fotos oder Nachrichten von früher. Fotos, die du in deinem lokalen Album „Erinnerungen“ gespeichert hast, bleiben nur auf deinem Gerät und lassen sich dort löschen. Meldet sich auf dem Gerät eine andere Apple-ID an, löscht die App alle lokalen Daten des Fadens samt Album.</li>
   <li>Gespeicherte Erinnerungen und Einstellungen liegen nur auf deinem Gerät und werden mit der App gelöscht. Für das Erinnerungs-Widget (Plus) legt die App bis zu 30 verkleinerte Kopien aus eurem Album im gemeinsamen Speicher von App und Widget auf deinem Gerät ab; sie verlassen das Gerät nicht und werden beim Lösen des Fadens gelöscht.</li>
   <li>Anonyme Analysedaten bewahrt TelemetryDeck nach eigenen Fristen auf; sie lassen sich keiner Person zuordnen.</li>
@@ -80,7 +82,7 @@ E-Mail: <a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a> (Datensch
 <hr>
 
 <h1 id="en">HeartDistance – Privacy Policy</h1>
-<p class="muted">Last updated: December 7, 2026</p>
+<p class="muted">Last updated: December 9, 2026</p>
 
 <h2>Controller</h2>
 <p>Connexa GmbH, Wilerstrasse 82, 8370 Sirnach, Switzerland<br>
@@ -102,6 +104,7 @@ Email: <a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a> (privacy r
 <p>This data is stored in the app's public CloudKit database at Apple (iCloud). “Public” means the database belongs to the app rather than to your personal iCloud account, and every installation of HeartDistance can read from it. Your record is not listed or searchable; it can only be found with your 6-character pairing code. Anyone who knows your code could therefore read your record with technical effort. Share your code and invite link with your partner only.</p>
 <p>Apple runs the database as a processor. The controller can technically access the database but does so only to fix problems. The data is used only to make the app's features work; it is not analysed, sold or shared.</p>
 <p><strong>Instant widget updates (iOS 26 and later):</strong> so that a new photo appears in your partner's widget right away, the app stores the widget's push address (issued by Apple) together with your pairing code on a small server at Google Firebase (Google LLC, data center in the USA, us-central1). The server only sends a “new photo” signal through Apple's push service — photos, texts or locations never pass through it.</p>
+<p><strong>Android app:</strong> HeartDistance is also available for Android, and an iPhone and an Android phone can be connected to each other. The Android app does not access iCloud itself but goes through our server at Google Firebase (Google LLC, data center in the USA, us-central1). It reads and writes the same entries in the CloudKit database on behalf of the Android device (name, emoji, location rounded to about 100&nbsp;m, photos, notes, pulses, answers to the question of the day) and only passes them through without storing them. The server stores only your pairing code, your side of the thread, a random installation and device ID and the Android device's push address (Firebase Cloud Messaging). If your partner uses Android, your entries reach their device the same way. The Android app uses no analytics services and currently offers no purchases.</p>
 <p><strong>Transfers to the USA:</strong> Google LLC and Apple Inc. are certified under the EU-U.S. Data Privacy Framework and the Swiss-U.S. Data Privacy Framework; in addition, the European Commission's Standard Contractual Clauses in the Google Cloud and Apple data processing terms apply.</p>
 
 <h2>What we don't do</h2>
@@ -132,6 +135,7 @@ Email: <a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a> (privacy r
 <ul>
   <li>Location, the latest note and the latest photo are overwritten with every new update.</li>
   <li>Push messages between you (pulses, heads-ups) are deleted as soon as your partner's device has collected them.</li>
+  <li>An Android device's server entries (pairing code, side, device ID, push address) are deleted when the thread is untied; the server removes invalid push addresses automatically. What remains is only the random installation ID with a check value (so the app can keep signing in) and, to stop codes from being guessed, an hourly counter under a hash of the IP address — the IP address itself is never stored.</li>
   <li><strong>“Untie the thread”</strong> in Settings ends the thread for both of you from version 4.2.2: the shared record (names, emojis, locations, photos, notes, pulses, milestones) is deleted with every entry that belongs to it — answers to the question of the day, trip status, device entries, surprises and letters — and so is your widget push address. Nobody can use the old code afterwards; whoever enters it sees no earlier photos or messages. Photos you kept in your local “Memories” album stay only on your device, where you can delete them. If a different Apple ID signs in on the device, the app deletes all local data of the thread, including the album.</li>
   <li>Saved memories and settings live only on your device and are deleted with the app. For the Memories widget (Plus), the app keeps up to 30 reduced copies from your album in the storage the app and its widgets share on your device; they never leave the device and are deleted when you untie the thread.</li>
   <li>TelemetryDeck keeps anonymous analytics according to its own retention periods; they cannot be linked to a person.</li>
